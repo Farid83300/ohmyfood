@@ -1,4 +1,4 @@
-# ![Logo OhMyFood](./assets/images/logo/ohmyfood@2x.svg)
+# ![Logo OhMyFood](./assets/images/logo/logo.jpeg)
 
 OhMyFood est un site vitrine permettant de réserver le menu qui convient parmi une sélection de restaurants gastronomiques. Ce README fournit un aperçu du projet, des instructions d'installation et des directives d'utilisation.
 

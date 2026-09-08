@@ -1,0 +1,49 @@
+// ===========================
+// HEART COMPONENT (carte + menu)
+// ===========================
+.card__heart,
+.menu__heart {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  flex-shrink: 0;
+
+  i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+  }
+
+  // Coeur vide (regular)
+  .fa-regular {
+    color: $text-dark;
+    opacity: 1;
+  }
+
+  // Coeur plein (solid) caché par défaut
+  .fa-solid {
+    background: linear-gradient(to bottom, $secondary, $primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0);
+  }
+
+  // Animation au survol
+  &:hover {
+    .fa-regular {
+      opacity: 0;
+    }
+
+    .fa-solid {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+      animation: heart-fill 0.5s ease forwards;
+    }
+  }
+}

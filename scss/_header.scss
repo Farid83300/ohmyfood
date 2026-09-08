@@ -1,0 +1,32 @@
+// ===========================
+// HEADER
+// ===========================
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 24px;
+  background: $white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  position: relative;
+
+  &__logo {
+    height: 36px;
+  }
+
+  &__back {
+    position: absolute;
+    left: 24px;
+    font-size: 1.2rem;
+    color: $text-dark;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateX(-3px);
+    }
+  }
+
+  &--restaurant {
+    box-shadow: none;
+  }
+}

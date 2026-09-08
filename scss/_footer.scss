@@ -1,0 +1,54 @@
+// ===========================
+// FOOTER
+// ===========================
+.footer {
+  background: $bg-dark;
+  padding: 28px 24px;
+
+  &__logo {
+    font-family: $font-logo;
+    font-size: 1.2rem;
+    color: $text-light;
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    li a {
+      color: $text-light;
+      font-size: 0.95rem;
+
+      i {
+        width: 20px;
+        margin-right: 8px;
+        font-size: 0.85rem;
+      }
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  @include desktop {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding: 40px 60px;
+
+    &__logo {
+      margin-bottom: 0;
+      margin-left: auto;
+      font-size: 1.4rem;
+    }
+
+    &__links {
+      flex-direction: row;
+      gap: 20px;
+    }
+  }
+}

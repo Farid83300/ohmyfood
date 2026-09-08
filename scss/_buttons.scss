@@ -1,0 +1,24 @@
+// ===========================
+// BUTTONS
+// ===========================
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: $font-body;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  text-align: center;
+
+  &--primary {
+    @include gradient-btn;
+
+    &:hover {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+      filter: brightness(1.08);
+    }
+  }
+}

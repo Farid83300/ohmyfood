@@ -1,0 +1,68 @@
+// ===========================
+// LOADER ANIMATIONS
+// ===========================
+@keyframes loader-bounce {
+  0% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(-20px);
+    opacity: 1;
+  }
+}
+
+@keyframes loader-fadeout {
+  0% {
+    opacity: 1;
+    visibility: visible;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+// ===========================
+// MENU ITEMS - Apparition progressive
+// ===========================
+@keyframes menu-item-appear {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// ===========================
+// HEART ANIMATION
+// ===========================
+@keyframes heart-fill {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+// ===========================
+// SECTION TITLE UNDERLINE
+// ===========================
+@keyframes underline-grow {
+  from {
+    width: 0;
+  }
+  to {
+    width: 40px;
+  }
+}

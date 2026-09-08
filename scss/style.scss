@@ -1,0 +1,21 @@
+// ===========================
+// OhMyFood - Feuille de styles principale
+// ===========================
+
+// Configuration
+@import 'variables';
+@import 'base';
+@import 'animations';
+
+// Composants
+@import 'loader';
+@import 'buttons';
+@import 'heart';
+
+// Layout
+@import 'header';
+@import 'footer';
+
+// Pages
+@import 'home';
+@import 'restaurant';

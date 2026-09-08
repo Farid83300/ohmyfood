@@ -1,0 +1,33 @@
+// ===========================
+// LOADING SPINNER
+// ===========================
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: $white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  z-index: 9999;
+  animation: loader-fadeout 0.5s 3s forwards;
+
+  &__circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: linear-gradient($secondary, $primary);
+    animation: loader-bounce 0.6s infinite alternate;
+
+    &:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    &:nth-child(3) {
+      animation-delay: 0.4s;
+    }
+  }
+}
